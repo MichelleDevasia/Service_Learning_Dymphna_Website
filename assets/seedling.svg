@@ -1,0 +1,9 @@
+<svg viewBox="0 0 200 122" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<g fill="none" stroke="#98b29a" stroke-linecap="round">
+<path d="M14 111Q49 105 81 108T178 109M59 116H129"/>
+<path d="M101 108Q112 74 93 45" stroke="#3b6e45" stroke-width="3"/>
+</g>
+<g class="leaf-l"><path fill="#66915f" d="M103 77Q50 88 26 39Q84 30 103 77"/><path fill="none" stroke="#ecf3dc" d="M101 76Q78 55 43 46"/></g>
+<g class="leaf-r"><path fill="#3b6e45" d="M104 69Q105 22 166 16Q157 68 104 69"/><path fill="none" stroke="#ecf3dc" d="M105 68Q121 44 151 26"/></g>
+<path fill="#93ac65" class="leaf-t" d="M96 51Q71 32 83 8Q106 20 96 51"/>
+</svg>
